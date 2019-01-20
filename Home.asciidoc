@@ -1,0 +1,6 @@
+Karte-des-Rumtreibers besteht aus 2 Teilen:
+- App
+- Server
+
+zum Ingangsetzen Zugangsdaten zum OHDM-Server in config.xml eintragen und eigenen GoogleMapsAPI-Key in debug/.../Google_maps_api.xml eintragen. 
+Virtueller Server (rumtreiber.f4.htw-berlin.de) muss laufen (freigeschaltet bis 30.03.19 | Stand: 20.01.19).
